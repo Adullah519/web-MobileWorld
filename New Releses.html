@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MobileWorld - New Releases</title>
+
+<script type="text/javascript">
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr; 
+  for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() {
+  var d=document; 
+  if(d.images){ 
+    if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; 
+    for(i=0; i<a.length; i++)
+      if(a[i].indexOf("#")!=0){ 
+        d.MM_p[j]=new Image; 
+        d.MM_p[j++].src=a[i];
+      }
+  }
+}
+function MM_findObj(n, d) {
+  var x;
+  if(!d) d=document;
+  if(d.getElementById) x=d.getElementById(n);
+  return x;
+}
+function MM_swapImage() {
+  var i,j=0,x,a=MM_swapImage.arguments; 
+  document.MM_sr=new Array; 
+  for(i=0;i<(a.length-2);i+=3)
+    if ((x=MM_findObj(a[i]))!=null){
+      document.MM_sr[j++]=x; 
+      if(!x.oSrc) x.oSrc=x.src; 
+      x.src=a[i+2];
+    }
+}
+</script>
+
+<style>
+body {
+  background-image: url("Images/Backgoround.jpg");
+  font-family: Arial, sans-serif;
+  color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVIGATION TABLE STYLES */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+td, th {
+  border: none;
+  padding: 0;
+}
+
+/* GLASS SECTION WRAPPER */
+.glass-section {
+  position: relative;
+  padding: 40px 0;
+}
+
+/* GLASS BLUR BAR */
+.glass-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 120px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 0;
+}
+
+/* PRODUCT CARD */
+.product-card {
+  position: relative;
+  z-index: 1;
+  background: rgba(0,0,0,0.7);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px;
+  display: inline-block;
+  vertical-align: top;
+  width: 300px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0,255,200,0.2);
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,255,200,0.6);
+}
+
+/* PRODUCT CONTENT */
+.product-title {
+  color: #00ffd5;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.description {
+  color: #ccc;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: gold;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* VIDEO */
+iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+/* GLASS BUTTON */
+.buy-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 22px;
+  border-radius: 25px;
+
+  background: rgba(0,255,200,0.15);
+  color: #00ffd5;
+  font-weight: bold;
+  text-decoration: none;
+
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  border: 1px solid rgba(0,255,200,0.4);
+  box-shadow: 0 0 10px rgba(0,255,200,0.3);
+
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: rgba(0,255,200,0.3);
+  box-shadow: 0 0 20px rgba(0,255,200,0.8);
+  transform: scale(1.05);
+}
+
+/* PAGE TITLE */
+h2 {
+  text-align: center;
+  color: #00B3FF;
+  margin-bottom: 30px;
+}
+</style>
+</head>
+
+<body onLoad="MM_preloadImages(
+  'Images/button_home (5).png',
+  'Images/button_plans (3).png',
+  'Images/button_new-releases (3).png',
+  'Images/button_products (3).png',
+  'Images/button_accessories (3).png',
+  'Images/button_help (3).png',
+  'Images/button_contact-us (3).png'
+)">
+
+<!-- NAVIGATION TABLE (UNCHANGED) -->
+<table>
+<tr>
+<td colspan="7">
+<img src="Images/Untitled (2).png" width="100%" height="200" alt="Mobile World Banner">
+</td>
+</tr>
+
+<tr>
+<td><a href="index.html"><img src="Images/button_home (4).png" width="165" alt="Home Button"></a></td>
+<td><a href="Plans.html"><img src="../../Downloads/button_plans (2).png" width="150" alt="Plans Button"></a></td>
+<td><a href="New Releses.html"><img src="../../Downloads/button_new-releases (2).png" width="200" alt="New Releases Button"></a></td>
+<td><a href="Products.html"><img src="../../Downloads/button_products (2).png" width="200" alt="Products Button"></a></td>
+<td><a href="Accessories.html"><img src="../../Downloads/button_accessories (2).png" width="200" alt="Accessories Button"></a></td>
+<td><a href="Help.html"><img src="Images/button_help (2).png" width="125" alt="Help Button"></a></td>
+<td><a href="Contact us.html"><img src="Images/button_contact-us (2).png" width="200" alt="Contact Us Button"></a></td>
+</tr>
+</table>
+
+<!-- NEW RELEASES SECTION -->
+<div class="glass-section">
+<div class="glass-bar"></div>
+
+<h2>New Releases</h2>
+
+<!-- PRODUCT CARDS -->
+<div class="product-card">
+  <div class="product-title">AirPods Pro 3</div>
+  <img src="Images/Airpod 3.png" alt="AirPods Pro 3 Image">
+  <p class="description">The world’s best in-ear Active Noise Cancellation, with heart rate sensing during workouts.</p>
+  <p class="price">£219</p>
+  <iframe src="https://www.youtube.com/embed/EMmKs8vMKhU" title="AirPods Pro 3 Video" allowfullscreen></iframe>
+  <a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="product-card">
+  <div class="product-title">AirPods 4</div>
+  <img src="Images/Airpod 4.png" alt="AirPods 4 Image">
+  <p class="description">The next evolution of sound, comfort and noise control.</p>
+  <p class="price">£169</p>
+  <iframe src="https://www.youtube.com/embed/bCqnOn23LWE" title="AirPods 4 Video" allowfullscreen></iframe>
+  <a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="product-card">
+  <div class="product-title">SAMSUNG Galaxy Watch 8</div>
+  <img src="Images/Samsung Smart watch.png" alt="Samsung Galaxy Watch 8 Image">
+  <p class="description">Tracks sports, steps, distance, calories, sleep. Monitors heart rate, blood oxygen, stress, temperature. Battery life up to 85 hours. Waterproof (IP68). GPS. Compatible with Android. Cellular / WiFi / Bluetooth. 2 year guarantee.</p>
+  <p class="price">£499</p>
+  <iframe src="https://www.youtube.com/embed/JxAkxvcrLYg" title="Samsung Galaxy Watch 8 Video" allowfullscreen></iframe>
+  <a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+</div>
+
+<!-- LAPTOP SECTION -->
+<div class="glass-section">
+<div class="glass-bar"></div>
+
+<div class="product-card" style="text-align:center; width:650px; margin:0 auto;">
+  <h2>SAMSUNG Galaxy Book3 360</h2>
+  <img src="Images/alptop.png" alt="Galaxy Book3 360 Front View" style="width:45%; margin-right:10px;">
+  <img src="Images/Laptop.png" alt="Galaxy Book3 360 Side View" style="width:45%;">
+  <p>The Samsung Galaxy Book3 360 is a versatile 2-in-1 laptop with a stunning AMOLED touchscreen that flips into tablet mode. Powered by high-performance processors and long-lasting battery life, it delivers smooth multitasking, creativity, and productivity on the go.</p>
+  <iframe src="https://www.youtube.com/embed/-E_bK7X2rwc" title="Galaxy Book3 360 Video" allowfullscreen></iframe>
+  <a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+</div>
+
+</body>
+</html>

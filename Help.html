@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MobileWorld - Help</title>
+
+<script type="text/javascript">
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr; 
+  for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() {
+  var d=document; 
+  if(d.images){ 
+    if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; 
+    for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ 
+      d.MM_p[j]=new Image; 
+      d.MM_p[j++].src=a[i];
+    }
+  }
+}
+
+function MM_findObj(n, d) {
+  var x;
+  if(!d) d=document;
+  if(d.getElementById) x=d.getElementById(n);
+  return x;
+}
+
+function MM_swapImage() {
+  var i,j=0,x,a=MM_swapImage.arguments; 
+  document.MM_sr=new Array; 
+  for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){
+     document.MM_sr[j++]=x; 
+     if(!x.oSrc) x.oSrc=x.src; 
+     x.src=a[i+2];
+   }
+}
+</script>
+
+<style>
+body {
+  color: white;
+  font-size: 22px;
+  font-family: Segoe UI, Arial, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  background-image: url("Images/Backgoround.jpg");
+  margin: 0;
+}
+
+.help-container {
+  padding: 30px;
+}
+</style>
+
+</head>
+
+<body onLoad="MM_preloadImages(
+'Images/button_home (5).png',
+'Images/button_plans (3).png',
+'Images/button_new-releases (3).png',
+'Images/button_products (3).png',
+'Images/button_accessories (3).png',
+'Images/button_help (3).png',
+'Images/button_contact-us (3).png'
+)">
+
+<!-- HEADER -->
+<table width="100%" border="1">
+<tr>
+<td colspan="7">
+<img src="Images/Untitled (2).png" width="100%" height="200" alt="Mobile World Banner">
+</td>
+</tr>
+
+<tr>
+<td>
+<a href="index.html" onMouseOver="MM_swapImage('home','','Images/button_home (5).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_home (4).png" width="165" height="67" id="home" alt="Home">
+</a>
+</td>
+
+<td>
+<a href="Plans.html" onMouseOver="MM_swapImage('plans','','Images/button_plans (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="../../Downloads/button_plans (2).png" width="150" height="66" id="plans" alt="Plans">
+</a>
+</td>
+
+<td>
+<a href="New Releses.html" onMouseOver="MM_swapImage('new','','Images/button_new-releases (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="../../Downloads/button_new-releases (2).png" width="200" height="66" id="new" alt="New Releases">
+</a>
+</td>
+
+<td>
+<a href="Products.html" onMouseOver="MM_swapImage('prod','','Images/button_products (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="../../Downloads/button_products (2).png" width="200" height="66" id="prod" alt="Products">
+</a>
+</td>
+
+<td>
+<a href="Accessories.html" onMouseOver="MM_swapImage('acc','','Images/button_accessories (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="../../Downloads/button_accessories (2).png" width="200" height="66" id="acc" alt="Accessories">
+</a>
+</td>
+
+<td>
+<a href="Help.html" onMouseOver="MM_swapImage('help','','Images/button_help (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_help (2).png" width="125" height="66" id="help" alt="Help">
+</a>
+</td>
+
+<td>
+<a href="Contact us.html" onMouseOver="MM_swapImage('contact','','Images/button_contact-us (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_contact-us (2).png" width="200" height="66" id="contact" alt="Contact">
+</a>
+</td>
+</tr>
+</table>
+
+<!-- HELP CONTENT -->
+<div class="help-container">
+
+<h2>⭐ Help Center</h2>
+
+<p>
+Welcome to our Help Center. This page is designed to guide you, answer your questions,
+and make your experience on our website smooth and easy.
+</p>
+
+<h3>Frequently Asked Questions</h3>
+<ul>
+<li>How to navigate our website</li>
+<li>How to find product details and reviews</li>
+<li>How to contact support</li>
+<li>Troubleshooting basic issues</li>
+</ul>
+
+<h3>Troubleshooting</h3>
+<ul>
+<li>Refresh the page if content is not loading</li>
+<li>Clear browser cache for display issues</li>
+<li>Check your internet connection</li>
+<li>Try another browser or device</li>
+</ul>
+
+<h3>Guides  How-Tos</h3>
+<ul>
+<li>Using site features</li>
+<li>Comparing products</li>
+<li>Submitting forms or requests</li>
+<li>Accessing your account</li>
+</ul>
+
+<h3>🔵 Need More Help?</h3>
+<p>
+Email: mobileworldstation@email.com<br>
+Phone: +44 7719 201820<br>
+Support Hours: Monday–Friday, 9 AM – 6 PM
+</p>
+
+</div>
+
+</body>
+</html>

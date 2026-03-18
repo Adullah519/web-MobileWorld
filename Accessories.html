@@ -1,0 +1,266 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MobileWorld - Accessories</title>
+
+<script type="text/javascript">
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr; 
+  for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() {
+  var d=document; 
+  if(d.images){ 
+    if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; 
+    for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ 
+      d.MM_p[j]=new Image; 
+      d.MM_p[j++].src=a[i];
+    }
+  }
+}
+
+function MM_findObj(n, d) {
+  var x;
+  if(!d) d=document;
+  if(d.getElementById) x=d.getElementById(n);
+  return x;
+}
+
+function MM_swapImage() {
+  var i,j=0,x,a=MM_swapImage.arguments; 
+  document.MM_sr=new Array; 
+  for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){
+     document.MM_sr[j++]=x; 
+     if(!x.oSrc) x.oSrc=x.src; 
+     x.src=a[i+2];
+   }
+}
+</script>
+
+<style>
+body {
+  color: white;
+  background-image: url("Images/Backgoround.jpg");
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* PRODUCTS SECTION */
+.products {
+  position: relative;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.products h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+/* GLASS BLUR BAR */
+.glass-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 55%;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 0;
+}
+
+/* GRID */
+.product-grid {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.product {
+  width: 220px;
+  background: rgba(0,0,0,0.7);
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0,255,200,0.2);
+}
+
+/* HOVER */
+.product:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,255,200,0.6);
+}
+
+/* IMAGE */
+.product img {
+  width: 160px;
+  margin: 10px 0;
+}
+
+/* TEXT */
+.product p:first-child {
+  color: #00ffd5;
+  font-weight: bold;
+}
+
+.product p:nth-child(3) {
+  color: gold;
+  font-weight: bold;
+}
+
+/* GLASS BUY BUTTON */
+.buy-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 22px;
+  border-radius: 25px;
+
+  background: rgba(0,255,200,0.15);
+  color: #00ffd5;
+  font-weight: bold;
+  text-decoration: none;
+
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  border: 1px solid rgba(0,255,200,0.4);
+  box-shadow: 0 0 10px rgba(0,255,200,0.3);
+
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: rgba(0,255,200,0.3);
+  box-shadow: 0 0 20px rgba(0,255,200,0.8);
+  transform: scale(1.05);
+}
+</style>
+
+</head>
+
+<body onLoad="MM_preloadImages(
+'Images/button_home (5).png',
+'Images/button_plans (3).png',
+'Images/button_new-releases (3).png',
+'Images/button_products (3).png',
+'Images/button_accessories (3).png',
+'Images/button_help (3).png',
+'Images/button_contact-us (3).png'
+)">
+
+<!-- HEADER + NAV (UNCHANGED) -->
+<table width="100%" border="1">
+<tr>
+<td colspan="7">
+<img src="Images/Untitled (2).png" width="100%" height="200" alt="Mobile World Banner">
+</td>
+</tr>
+
+<tr>
+<td>
+<a href="index.html" onMouseOver="MM_swapImage('home','','Images/button_home (5).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_home (4).png" width="165" height="67" id="home" alt="Home">
+</a>
+</td>
+
+<td>
+<a href="Plans.html" onMouseOver="MM_swapImage('plans','','Images/button_plans (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_plans (2).png" width="150" height="66" id="plans" alt="Plans">
+</a>
+</td>
+
+<td>
+<a href="New Releses.html" onMouseOver="MM_swapImage('new','','Images/button_new-releases (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_new-releases (2).png" width="200" height="66" id="new" alt="New Releases">
+</a>
+</td>
+
+<td>
+<a href="Products.html" onMouseOver="MM_swapImage('prod','','Images/button_products (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_products (2).png" width="200" height="66" id="prod" alt="Products">
+</a>
+</td>
+
+<td>
+<a href="Accessories.html" onMouseOver="MM_swapImage('acc','','Images/button_accessories (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_accessories (2).png" width="200" height="66" id="acc" alt="Accessories">
+</a>
+</td>
+
+<td>
+<a href="Help.html" onMouseOver="MM_swapImage('help','','Images/button_help (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_help (2).png" width="125" height="66" id="help" alt="Help">
+</a>
+</td>
+
+<td>
+<a href="Contact us.html" onMouseOver="MM_swapImage('contact','','Images/button_contact-us (3).png',1)" onMouseOut="MM_swapImgRestore()">
+<img src="Images/button_contact-us (2).png" width="200" height="66" id="contact" alt="Contact Us">
+</a>
+</td>
+</tr>
+</table>
+
+<!-- PRODUCTS -->
+<section class="products">
+<h2>Accessories</h2>
+
+<div class="glass-bar"></div>
+
+<div class="product-grid">
+
+<div class="product">
+<p>Apple Fast Charger</p>
+<img src="Images/Apple Charger.png" alt="Apple Fast Charger">
+<p>£13.99</p>
+<p>20W fast charger with PD 3.0 technology.</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="product">
+<p>Fast Charging Cable</p>
+<img src="Images/Cable.png" alt="Fast Charging Cable">
+<p>£17.99</p>
+<p>240W ultra-fast durable USB-C cable.</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="product">
+<p>Samsung Screen Protector</p>
+<img src="Images/Screen Portector.png" alt="Samsung Screen Protector">
+<p>£8.99</p>
+<p>Tempered glass with full protection.</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="product">
+<p>Samsung Fast Charger</p>
+<img src="Images/Sam Charger.png" alt="Samsung Fast Charger">
+<p>£19.99</p>
+<p>Reliable fast charging for Samsung devices.</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+<div class="product">
+<p>iPhone 17 Pro Max Case</p>
+<img src="Images/Iphone back COver.png" alt="iPhone Case">
+<p>£59.99</p>
+<p>Stylish protective case with durable design.</p>
+<a href="#" class="buy-btn">Buy Now</a>
+</div>
+
+</div>
+</section>
+
+</body>
+</html>

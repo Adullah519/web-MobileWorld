@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MobileWorld - Finance Plans</title>
+
+<script type="text/javascript">
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() {
+  var d=document; 
+  if(d.images){ 
+    if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; 
+    for(i=0; i<a.length; i++)
+      if(a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i]; }
+  }
+}
+function MM_findObj(n, d) {
+  var x;
+  if(!d) d=document;
+  if(d.getElementById) x=d.getElementById(n);
+  return x;
+}
+function MM_swapImage() {
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; 
+  for(i=0;i<(a.length-2);i+=3)
+    if ((x=MM_findObj(a[i]))!=null){
+      document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];
+    }
+}
+</script>
+
+<style>
+body {
+  background-image: url("Images/Backgoround.jpg");
+  font-family: Arial, sans-serif;
+  color: #00B3FF;
+  margin: 0;
+  padding: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: none;
+  padding: 0;
+}
+
+/* FINANCE PLANS SECTION */
+.plans-wrapper {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.plans-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.plan-box {
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  width: 260px;
+  padding: 25px;
+  transition: 0.3s;
+  border: 1px solid rgba(0,255,200,0.3);
+  box-shadow: 0 0 10px rgba(0,255,200,0.2);
+}
+
+.plan-box:hover {
+  transform: scale(1.05);
+  border-color: #00ffcc;
+  box-shadow: 0 0 20px rgba(0,255,200,0.6);
+}
+
+.plan-box h2 {
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+.plan-box .price {
+  font-size: 20px;
+  margin: 10px 0;
+  color: gold;
+}
+
+.plan-box ul {
+  list-style: none;
+  padding: 0;
+  color: #ccc;
+}
+
+.plan-box ul li {
+  margin: 8px 0;
+}
+
+.plan-box button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: 1px solid rgba(0,255,200,0.4);
+  background: rgba(0,255,200,0.15);
+  color: #00ffd5;
+  font-weight: bold;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: 0.3s;
+}
+
+.plan-box button:hover {
+  background: rgba(0,255,200,0.3);
+  box-shadow: 0 0 20px rgba(0,255,200,0.8);
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body onLoad="MM_preloadImages('Images/button_home (5).png')">
+
+<!-- HEADER + NAVIGATION -->
+<table>
+<tr>
+<td colspan="7">
+<img src="Images/Untitled (2).png" width="100%" height="200" alt="Mobile World Banner">
+</td>
+</tr>
+<tr>
+<td><a href="index.html"><img src="Images/button_home (4).png" width="165" height="67" alt="Home Button"></a></td>
+<td><a href="Plans.html"><img src="../../Downloads/button_plans (2).png" width="150" height="66" alt="Plans Button"></a></td>
+<td><a href="New Releses.html"><img src="../../Downloads/button_new-releases (2).png" width="200" height="66" alt="New Releases Button"></a></td>
+<td><a href="Products.html"><img src="../../Downloads/button_products (2).png" width="200" height="66" alt="Products Button"></a></td>
+<td><a href="Accessories.html"><img src="../../Downloads/button_accessories (2).png" width="200" height="66" alt="Accessories Button"></a></td>
+<td><a href="Help.html"><img src="Images/button_help (2).png" width="125" height="66" alt="Help Button"></a></td>
+<td><a href="Contact us.html"><img src="Images/button_contact-us (2).png" width="200" height="66" alt="Contact Us Button"></a></td>
+</tr>
+</table>
+
+<!-- FINANCE PLANS CONTENT -->
+<div class="plans-wrapper">
+  <h1>Finance Plans for Products</h1>
+  <div class="plans-container">
+
+    <!-- iPhone 17 Pro Max -->
+    <div class="plan-box">
+      <h2>iPhone 17 Pro Max</h2>
+      <p class="price">£1,099</p>
+      <ul>
+        <li>Finance: £100/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: iPhone 17 Pro Max</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- Samsung Galaxy S25 Ultra -->
+    <div class="plan-box">
+      <h2>Samsung Galaxy S25 Ultra</h2>
+      <p class="price">£1,599</p>
+      <ul>
+        <li>Finance: £133/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: Samsung Galaxy S25 Ultra</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- Google Pixel 10 Pro -->
+    <div class="plan-box">
+      <h2>Google Pixel 10 Pro</h2>
+      <p class="price">£1,299</p>
+      <ul>
+        <li>Finance: £108/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: Google Pixel 10 Pro</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- OnePlus 12 Pro -->
+    <div class="plan-box">
+      <h2>OnePlus 12 Pro</h2>
+      <p class="price">£1,149</p>
+      <ul>
+        <li>Finance: £96/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: OnePlus 12 Pro</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- iPhone 16 Pro -->
+    <div class="plan-box">
+      <h2>iPhone 16 Pro</h2>
+      <p class="price">£999</p>
+      <ul>
+        <li>Finance: £84/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: iPhone 16 Pro</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- Samsung Galaxy Z Fold 5 -->
+    <div class="plan-box">
+      <h2>Samsung Galaxy Z Fold 5</h2>
+      <p class="price">£1,899</p>
+      <ul>
+        <li>Finance: £158/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: Samsung Galaxy Z Fold 5</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- Google Pixel 11 XL -->
+    <div class="plan-box">
+      <h2>Google Pixel 11 XL</h2>
+      <p class="price">£1,199</p>
+      <ul>
+        <li>Finance: £100/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: Google Pixel 11 XL</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- OnePlus 11T -->
+    <div class="plan-box">
+      <h2>OnePlus 11T</h2>
+      <p class="price">£1,049</p>
+      <ul>
+        <li>Finance: £87/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: OnePlus 11T</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- iPhone 16 Mini -->
+    <div class="plan-box">
+      <h2>iPhone 16 Mini</h2>
+      <p class="price">£899</p>
+      <ul>
+        <li>Finance: £75/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: iPhone 16 Mini</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+    <!-- Samsung Galaxy A95 -->
+    <div class="plan-box">
+      <h2>Samsung Galaxy A95</h2>
+      <p class="price">£699</p>
+      <ul>
+        <li>Finance: £58/month</li>
+        <li>Term: 12 months</li>
+        <li>Interest: 0%</li>
+        <li>Product included: Samsung Galaxy A95</li>
+      </ul>
+      <button>Select</button>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

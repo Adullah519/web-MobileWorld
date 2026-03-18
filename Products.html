@@ -1,0 +1,192 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MobileWorld - Products</title>
+
+<script type="text/javascript">
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr; 
+  for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() {
+  var d=document; 
+  if(d.images){ 
+    if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; 
+    for(i=0; i<a.length; i++)
+      if(a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i]; }
+  }
+}
+function MM_findObj(n, d) {
+  var x;
+  if(!d) d=document;
+  if(d.getElementById) x=d.getElementById(n);
+  return x;
+}
+function MM_swapImage() {
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; 
+  for(i=0;i<(a.length-2);i+=3)
+    if ((x=MM_findObj(a[i]))!=null){
+      document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];
+    }
+}
+</script>
+
+<style>
+body {
+  background-image: url("Images/Backgoround.jpg");
+  font-family: Arial, sans-serif;
+  color: #00B3FF;
+  margin: 0;
+  padding: 0;
+}
+
+/* PRODUCT TABLE */
+.product-table {
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* PRODUCT BOXES */
+.product-box {
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px;
+  display: inline-block;
+  vertical-align: top;
+  width: 300px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 179, 255, 0.8);
+}
+
+.product-box img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-box h2 {
+  font-size: 20px;
+  color: #00B3FF;
+  margin-bottom: 10px;
+}
+
+.product-box p {
+  color: #ddd;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* VIDEO EMBED */
+iframe {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* BUY BUTTON */
+.buy-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 25px;
+  background: rgba(0,179,255,0.2);
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(0,179,255,0.5);
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: rgba(0,179,255,0.4);
+  color: white;
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body onLoad="MM_preloadImages('Images/button_home (5).png')">
+
+<!-- HEADER + NAVIGATION -->
+<table width="100%" border="1">
+<tr>
+<td colspan="7">
+<img src="Images/Untitled (2).png" width="100%" height="200" alt="Mobile World Banner">
+</td>
+</tr>
+
+<tr>
+<td width="253">
+<a href="index.html"><img src="Images/button_home (4).png" width="165" height="67" alt="Home"></a>
+</td>
+<td width="190">
+<a href="Plans.html"><img src="../../Downloads/button_plans (2).png" width="150" height="66" alt="Plans"></a>
+</td>
+<td width="253">
+<a href="New Releses.html"><img src="../../Downloads/button_new-releases (2).png" width="200" height="66" alt="New Releases"></a>
+</td>
+<td width="253">
+<a href="Products.html"><img src="../../Downloads/button_products (2).png" width="200" height="66" alt="Products"></a>
+</td>
+<td width="253">
+<a href="Accessories.html"><img src="../../Downloads/button_accessories (2).png" width="200" height="66" alt="Accessories"></a>
+</td>
+<td width="159">
+<a href="Help.html"><img src="Images/button_help (2).png" width="125" height="66" alt="Help"></a>
+</td>
+<td width="289">
+<a href="Contact us.html"><img src="Images/button_contact-us (2).png" width="200" height="66" alt="Contact Us"></a>
+</td>
+</tr>
+</table>
+
+<!-- PRODUCTS -->
+<div class="product-table">
+
+  <!-- iPhone 17 Pro Max -->
+  <div class="product-box">
+    <h2>iPhone 17 Pro Max</h2>
+    <img src="Images/Iphone_17-removebg-preview.png" alt="iPhone 17 Pro Max">
+    <p><em>Powerful iPhone with 6.9-inch display, A19 Pro chip and 48MP cameras.</em></p>
+    <p><strong>£1,099</strong></p>
+    <iframe src="https://www.youtube.com/embed/_-AS5DtDeqs?si=fwAbRxKt5XFFHfiG" title="iPhone video" allowfullscreen></iframe>
+    <a href="#" class="buy-btn">Buy Now</a>
+  </div>
+
+  <!-- Samsung Galaxy S25 Ultra -->
+  <div class="product-box">
+    <h2>Galaxy S25 Ultra</h2>
+    <img src="Images/S25.png" alt="Samsung Galaxy S25 Ultra">
+    <p><em>6.9” AMOLED, 200MP camera, S Pen and Galaxy AI features.</em></p>
+    <p><strong>£1,599</strong></p>
+    <iframe src="https://www.youtube.com/embed/3i1OB6wKYms?si=fwAbRxKt5XFFHfiG" title="Samsung video" allowfullscreen></iframe>
+    <a href="#" class="buy-btn">Buy Now</a>
+  </div>
+
+  <!-- Google Pixel 10 Pro XL -->
+  <div class="product-box">
+    <h2>Google Pixel 10 Pro XL</h2>
+    <img src="Images/Google Pixel 10.png" alt="Google Pixel 10 Pro XL">
+    <p><em>All-day battery, fast charging and smooth performance.</em></p>
+    <p><strong>£1,299</strong></p>
+    <iframe src="https://www.youtube.com/embed/Z3lqOEM6Zig?si=fwAbRxKt5XFFHfiG" title="Pixel video" allowfullscreen></iframe>
+    <a href="#" class="buy-btn">Buy Now</a>
+  </div>
+
+</div>
+
+</body>
+</html>

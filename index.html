@@ -1,0 +1,268 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MobileWorld</title>
+
+<script type="text/javascript">
+// Existing swap image scripts (unchanged)
+function MM_swapImgRestore(){var i,x,a=document.MM_sr;for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++)x.src=x.oSrc;}
+function MM_preloadImages(){var d=document;if(d.images){if(!d.MM_p)d.MM_p=new Array();var i,j=d.MM_p.length,a=MM_preloadImages.arguments;for(i=0;i<a.length;i++)if(a[i].indexOf("#")!=0){d.MM_p[j]=new Image;d.MM_p[j++].src=a[i];}}}
+function MM_findObj(n,d){var p,i,x;if(!d)d=document;if((p=n.indexOf("?"))>0&&parent.frames.length){d=parent.frames[n.substring(p+1)].document;n=n.substring(0,p);}if(!(x=d[n])&&d.all)x=d.all[n];for(i=0;!x&&i<d.forms.length;i++)x=d.forms[i][n];for(i=0;!x&&d.layers&&i<d.layers.length;i++)x=MM_findObj(n,d.layers[i].document);if(!x&&d.getElementById)x=d.getElementById(n);return x;}
+function MM_swapImage(){var i,j=0,x,a=MM_swapImage.arguments;document.MM_sr=new Array;for(i=0;i<(a.length-2);i+=3)if((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x;if(!x.oSrc)x.oSrc=x.src;x.src=a[i+2];}}
+</script>
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #0c0c0c;
+    color: #fff;
+}
+
+/* Banner */
+.banner-wrapper {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.banner-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-overlay {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(to bottom right, rgba(0,0,0,0.4), rgba(0,0,0,0.7));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.banner-overlay h1 {
+    font-size: 3rem;
+    color: #00B3FF;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    margin-bottom: 15px;
+    animation: fadeInDown 1s ease forwards;
+}
+
+.banner-overlay p {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.banner-overlay a {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    background: #00B3FF;
+    color: #000;
+    margin: 5px;
+    transition: all 0.3s;
+}
+
+.banner-overlay a:hover {
+    background: #fff;
+    color: #00B3FF;
+    transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    0% { opacity:0; transform: translateY(-50px);}
+    100% { opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+    0% { opacity:0; transform: translateY(50px);}
+    100% { opacity:1; transform: translateY(0);}
+}
+
+/* Featured Phones Grid */
+.featured-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+    padding: 30px 10px;
+    justify-items: center;
+}
+
+.phone-card {
+    perspective: 1000px;
+    width: 280px;
+}
+
+.phone-inner {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    border-radius: 15px;
+}
+
+.phone-card:hover .phone-inner {
+    transform: rotateY(180deg);
+}
+
+.phone-front, .phone-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(0,0,0,0.6);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.phone-front img {
+    width: 90%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.phone-back {
+    transform: rotateY(180deg);
+    color: #00B3FF;
+}
+
+.phone-back h3 {
+    margin: 10px 0;
+}
+
+.phone-back p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.phone-back a {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: #00B3FF;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.phone-back a:hover {
+    background: #fff;
+    color: #00B3FF;
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body onLoad="MM_preloadImages(
+'Images/button_new-releases (1).png','Images/button_contact-us.png','Images/button_help.png','Images/button_login-register.png',
+'Images/button_plans (1).png','Images/button_products.png','Images/button_plan.png','Images/button_product.png',
+'../../Downloads/button_login-register (4).png','../../Downloads/button_plans (3).png','../../Downloads/button_login-register (5).png',
+'../../Downloads/button_new-releases (3).png','../../Downloads/button_products (3).png','../../Downloads/button_accessories (3).png',
+'Images/button_help (3).png','Images/button_contact-us (3).png','Images/button_home (5).png'
+)">
+
+<!-- Navigation Banner Table (unchanged) -->
+<table border="1">
+  <tbody>
+    <tr>
+      <td colspan="7">
+        <img src="Images/Untitled (2).png" class="banner" alt="Banner"/>
+      </td>
+    </tr>
+    <tr>
+      <td class="button"><a href="index.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','Images/button_home (5).png',1)"><img src="Images/button_home (4).png" width="165" height="67" id="Image8" alt="Home"></a></td>
+      <td class="button"><a href="Plans.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Plans','','../../Downloads/button_plans (3).png',1)"><img src="../../Downloads/button_plans (2).png" width="150" height="66" id="Plans" alt="Plans"></a></td>
+      <td class="button"><a href="New Releses.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Newreleses ','','../../Downloads/button_new-releases (3).png',1)"><img src="../../Downloads/button_new-releases (2).png" width="200" height="66" id="Newreleses " alt="New Releases"></a></td>
+      <td class="button"><a href="Products.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Products','','../../Downloads/button_products (3).png',1)"><img src="../../Downloads/button_products (2).png" width="200" height="66" id="Products" alt="Products"></a></td>
+      <td class="button"><a href="Accessories.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Accessories','','../../Downloads/button_accessories (3).png',1)"><img src="../../Downloads/button_accessories (2).png" width="200" height="66" id="Accessories" alt="Accessories"></a></td>
+      <td class="button"><a href="Help.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','Images/button_help (3).png',1)"><img src="Images/button_help (2).png" width="125" height="66" id="Image6" alt="Help"></a></td>
+      <td class="button"><a href="Contact Us.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Contact','','Images/button_contact-us (3).png',1)"><img src="Images/button_contact-us (2).png" width="200" height="66" id="Contact" alt="Contact"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Hero Section -->
+<div class="banner-wrapper">
+    <img src="Images/Welcome.png" alt="Welcome Banner">
+    <div class="banner-overlay">
+        <h1>Welcome to MobileWorld</h1>
+        <p>Explore the latest smartphones, plans, and accessories!</p>
+        <a href="Products.html">Shop Now</a>
+        <a href="Plans.html">View Plans</a>
+    </div>
+</div>
+
+<!-- Featured Phones Flip Cards -->
+<div class="featured-container">
+    <!-- iPhone 17 -->
+    <div class="phone-card">
+        <div class="phone-inner">
+            <div class="phone-front">
+                <img src="Images/Iphone_17-removebg-preview.png" alt="iPhone 17">
+                <h3>iPhone 17 Pro Max</h3>
+            </div>
+            <div class="phone-back">
+                <h3>iPhone 17 Pro Max</h3>
+                <p>6.9-inch, A19 Pro, 48MP camera</p>
+                <p>£1,099</p>
+                <a href="Products.html">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Samsung Galaxy S25 -->
+    <div class="phone-card">
+        <div class="phone-inner">
+            <div class="phone-front">
+                <img src="Images/S25.png" alt="Galaxy S25">
+                <h3>Galaxy S25 Ultra</h3>
+            </div>
+            <div class="phone-back">
+                <h3>Galaxy S25 Ultra</h3>
+                <p>6.9" AMOLED, 200MP, S Pen</p>
+                <p>£1,599</p>
+                <a href="Products.html">Buy Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Pixel 10 Pro XL -->
+    <div class="phone-card">
+        <div class="phone-inner">
+            <div class="phone-front">
+                <img src="Images/Google Pixel 10.png" alt="Pixel 10">
+                <h3>Google Pixel 10 Pro XL</h3>
+            </div>
+            <div class="phone-back">
+                <h3>Google Pixel 10 Pro XL</h3>
+                <p>All-day battery, fast charging</p>
+                <p>£1,299</p>
+                <a href="Products.html">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
